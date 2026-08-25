@@ -1,1 +1,0 @@
-# karty_ba_gull
